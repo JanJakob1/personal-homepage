@@ -1,7 +1,7 @@
 ---
 title: "Fabrication and performance of highly stacked GeSi nanowire field effect transistors"
 
-event: "Lecture: Semiconductor Materials – Fundamentals and Fabrication"
+event: "Semiconductor Materials: Characterization, Processing and Devices"
 
 location: ETH Zurich
 
