@@ -33,7 +33,7 @@ tags: []
 featured: false
 
 image:
-  caption: 'A flow network in which the maximum flow and the minimum cut both have value 9.'
+  caption: ''
   focal_point: ""
 
 #links:
