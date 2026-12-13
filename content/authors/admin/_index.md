@@ -47,9 +47,9 @@ profiles:
   #  url: https://orcid.org/
 
 interests:
-  - Quantum Science & Engineering
+  - Quantum Science & Engineering, in particular Integrated Quantum Photonics
+  - Semiconductor Fabrication
   - Scientific Machine Learning
-  - Software Engineering
 
 education:
   - area: MSc Quantum Engineering
