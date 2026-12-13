@@ -47,6 +47,8 @@ sections:
     spacing: "6rem"
     content:
       title: Overview of my Research & Seminar Papers
+      # Number of papers to show (0 = all; the default is 5)
+      count: 0
       filters:
         folders:
           - publication
@@ -68,6 +70,8 @@ sections:
     id: talks
     content:
       title: Overview of my Seminar Talks
+      # Number of talks to show (0 = all; the default is 5)
+      count: 0
       filters:
         folders:
           - event
