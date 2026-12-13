@@ -19,8 +19,8 @@ main:
   - name: Talks
     url: /#talks
     weight: 13
-  - name: News
-    url: /#news
+  # - name: News
+  #   url: /#news
   # - name: Teaching
   #   url: teaching/
   #   weight: 40
