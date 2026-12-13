@@ -26,6 +26,8 @@ tags:
 
 featured: true
 
+# The PDF in this folder (multimode-readout.pdf) is linked automatically.
+# It is the thesis without the signed declaration of originality (last page).
 url_pdf: ''
 url_code: 'https://github.com/JanJakob1/resonant_multimode_readout'
 
