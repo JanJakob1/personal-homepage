@@ -46,7 +46,7 @@ sections:
     id: papers
     spacing: "6rem"
     content:
-      title: Overview of my Thesis & Seminar Papers
+      title: Overview of my Research & Seminar Papers
       filters:
         folders:
           - publication
